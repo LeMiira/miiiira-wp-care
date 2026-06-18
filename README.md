@@ -5,6 +5,8 @@
 [![License](https://img.shields.io/badge/License-GPLv2%20or%20later-brightgreen.svg?style=flat-square)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![Compliance](https://img.shields.io/badge/WordPress.org-100%25%20Compliant-success.svg?style=flat-square)](https://wordpress.org/plugins/developer/guidelines/)
 
+> 📥 **Quick Download**: [Download the latest version as a ZIP file](https://github.com/LeMiira/miiiira-wp-care/archive/refs/heads/main.zip)
+
 A lightweight, high-performance diagnostics, security auditing, and server performance monitoring companion for WordPress sites. **Miiiira WP Care** operates autonomously as a local dashboard or links securely with the central Miiiira Web Care hub.
 
 Designed with strict compliance to the official WordPress.org Plugin Directory Developer Guidelines, the plugin prioritizes security (strict SAVEE protocols, CSRF shields, capability locks) and granularity (local toggleable remote data scopes).
@@ -24,7 +26,7 @@ Designed with strict compliance to the official WordPress.org Plugin Directory D
 
 ## 🛠️ Installation & Setup
 
-1.  **Download or Clone**: Download the `miiiira-wp-care` directory and place it in your `/wp-content/plugins/` directory.
+1.  **Download**: [Download the plugin ZIP file](https://github.com/LeMiira/miiiira-wp-care/archive/refs/heads/main.zip) directly, or clone the repository via git. Unzip the contents (ensuring the folder name is `miiiira-wp-care`) and place it in your `/wp-content/plugins/` directory.
 2.  **Activate**: Navigate to your WordPress admin screen under **Plugins** and click **Activate** next to **Miiiira WP Care**.
 3.  **Explore**: Go to the **Miiiira** -> **WP Care** link in your WordPress sidebar to run your initial diagnostics.
 
